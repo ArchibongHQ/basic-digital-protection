@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+<title id="t">Keep work and personal apart</title>
+<desc id="d">Keeping work and personal accounts and profiles separate means one breach does not take both, and leaving stays clean.</desc>
+<rect x="0" y="0" width="800" height="450" fill="#0E1E3A"/>
+<rect x="10" y="10" width="780" height="430" rx="24" fill="none" stroke="#2E96FF" stroke-width="2" opacity="0.55"/>
+<rect x="682" y="52" width="30" height="52" rx="7" stroke="#2E96FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="720" y="52" width="30" height="52" rx="7" stroke="#3DD68C" stroke-width="5" fill="none"/>
+<text x="44" y="72" font-family="sans-serif" font-size="35" font-weight="700" fill="#FFFFFF">Keep work and personal apart</text>
+<text x="44" y="112" font-family="sans-serif" font-size="21" fill="#BFE0FF">One breach should not take both lives.</text>
+<rect x="44" y="132" width="120" height="6" rx="3" fill="#2E96FF"/>
+<rect x="36" y="178" width="220" height="196" rx="18" fill="#1B3462" stroke="#2E96FF" stroke-width="2"/>
+<circle cx="146" cy="216" r="20" fill="#2E96FF"/>
+<text x="146" y="224" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">1</text>
+<text x="146" y="270" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Separate accounts</text>
+<text x="146" y="300" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">Work mail and files</text>
+<text x="146" y="323" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">stay in work accounts</text>
+<path d="M262.0 276.0 H282.0 M274.0 268.0 L284.0 276.0 L274.0 284.0" stroke="#2E96FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="290" y="178" width="220" height="196" rx="18" fill="#1B3462" stroke="#2E96FF" stroke-width="2"/>
+<circle cx="400" cy="216" r="20" fill="#2E96FF"/>
+<text x="400" y="224" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">2</text>
+<text x="400" y="270" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Separate profiles</text>
+<text x="400" y="300" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">Browser and device</text>
+<text x="400" y="323" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">profiles per role</text>
+<path d="M516.0 276.0 H536.0 M528.0 268.0 L538.0 276.0 L528.0 284.0" stroke="#2E96FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="544" y="178" width="220" height="196" rx="18" fill="#1B3462" stroke="#2E96FF" stroke-width="2"/>
+<circle cx="654" cy="216" r="20" fill="#2E96FF"/>
+<text x="654" y="224" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">3</text>
+<text x="654" y="270" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Leave cleanly</text>
+<text x="654" y="300" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">Hand back work data</text>
+<text x="654" y="323" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">without your photos</text>
+<text x="400" y="418" text-anchor="middle" font-family="sans-serif" font-size="19" font-style="italic" fill="#BFE0FF">Separate accounts and profiles keep one breach contained.</text>
+</svg>

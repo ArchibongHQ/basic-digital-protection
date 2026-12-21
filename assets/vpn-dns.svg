@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+<title id="t">VPN and DNS, honestly</title>
+<desc id="d">A VPN hides traffic from the local network and trusted DNS can block bad domains, but logged in accounts still know you.</desc>
+<rect x="0" y="0" width="800" height="450" fill="#0E1E3A"/>
+<rect x="10" y="10" width="780" height="430" rx="24" fill="none" stroke="#2E96FF" stroke-width="2" opacity="0.55"/>
+<circle cx="716" cy="78" r="28" stroke="#2E96FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="716" cy="78" r="17" stroke="#3DD68C" stroke-width="5" fill="none"/><circle cx="716" cy="78" r="6" fill="#2E96FF"/>
+<text x="44" y="72" font-family="sans-serif" font-size="35" font-weight="700" fill="#FFFFFF">VPN and DNS, honestly</text>
+<text x="44" y="112" font-family="sans-serif" font-size="21" fill="#BFE0FF">Useful tools with clear limits.</text>
+<rect x="44" y="132" width="120" height="6" rx="3" fill="#2E96FF"/>
+<rect x="36" y="178" width="220" height="196" rx="18" fill="#1B3462" stroke="#2E96FF" stroke-width="2"/>
+<circle cx="146" cy="216" r="20" fill="#2E96FF"/>
+<text x="146" y="224" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">1</text>
+<text x="146" y="270" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">VPN hides traffic</text>
+<text x="146" y="300" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">Your network sees</text>
+<text x="146" y="323" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">a tunnel, not sites</text>
+<path d="M262.0 276.0 H282.0 M274.0 268.0 L284.0 276.0 L274.0 284.0" stroke="#2E96FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="290" y="178" width="220" height="196" rx="18" fill="#1B3462" stroke="#2E96FF" stroke-width="2"/>
+<circle cx="400" cy="216" r="20" fill="#2E96FF"/>
+<text x="400" y="224" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">2</text>
+<text x="400" y="270" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">DNS is the phone</text>
+<text x="400" y="296" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">book</text>
+<text x="400" y="326" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">A trusted resolver</text>
+<text x="400" y="349" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">can block bad domains</text>
+<path d="M516.0 276.0 H536.0 M528.0 268.0 L538.0 276.0 L528.0 284.0" stroke="#2E96FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="544" y="178" width="220" height="196" rx="18" fill="#1B3462" stroke="#2E96FF" stroke-width="2"/>
+<circle cx="654" cy="216" r="20" fill="#2E96FF"/>
+<text x="654" y="224" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">3</text>
+<text x="654" y="270" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Neither makes you</text>
+<text x="654" y="296" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">safe</text>
+<text x="654" y="326" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">Logged in accounts</text>
+<text x="654" y="349" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">still know it is you</text>
+<text x="400" y="418" text-anchor="middle" font-family="sans-serif" font-size="19" font-style="italic" fill="#BFE0FF">A VPN hides traffic from the local network, nothing more.</text>
+</svg>
