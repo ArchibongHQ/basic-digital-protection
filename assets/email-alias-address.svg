@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+<title id="t">Hide behind email aliases</title>
+<desc id="d">Email aliases forward to your real inbox, one per service, so spam reveals the leak and that alias can be turned off.</desc>
+<rect x="0" y="0" width="800" height="450" fill="#0E1E3A"/>
+<rect x="10" y="10" width="780" height="430" rx="24" fill="none" stroke="#2E96FF" stroke-width="2" opacity="0.55"/>
+<rect x="684" y="58" width="64" height="42" rx="7" stroke="#2E96FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M686 62 L716 84 L746 62" stroke="#2E96FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="72" font-family="sans-serif" font-size="35" font-weight="700" fill="#FFFFFF">Hide behind email aliases</text>
+<text x="44" y="112" font-family="sans-serif" font-size="21" fill="#BFE0FF">One real inbox, many front doors.</text>
+<rect x="44" y="132" width="120" height="6" rx="3" fill="#2E96FF"/>
+<rect x="36" y="178" width="220" height="196" rx="18" fill="#1B3462" stroke="#2E96FF" stroke-width="2"/>
+<circle cx="146" cy="216" r="20" fill="#2E96FF"/>
+<text x="146" y="224" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">1</text>
+<text x="146" y="270" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Alias per service</text>
+<text x="146" y="300" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">A unique address</text>
+<text x="146" y="323" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">for each signup</text>
+<path d="M262.0 276.0 H282.0 M274.0 268.0 L284.0 276.0 L274.0 284.0" stroke="#2E96FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="290" y="178" width="220" height="196" rx="18" fill="#1B3462" stroke="#2E96FF" stroke-width="2"/>
+<circle cx="400" cy="216" r="20" fill="#2E96FF"/>
+<text x="400" y="224" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">2</text>
+<text x="400" y="270" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Mail still arrives</text>
+<text x="400" y="300" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">It forwards to</text>
+<text x="400" y="323" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">your real inbox</text>
+<path d="M516.0 276.0 H536.0 M528.0 268.0 L538.0 276.0 L528.0 284.0" stroke="#2E96FF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="544" y="178" width="220" height="196" rx="18" fill="#1B3462" stroke="#2E96FF" stroke-width="2"/>
+<circle cx="654" cy="216" r="20" fill="#2E96FF"/>
+<text x="654" y="224" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">3</text>
+<text x="654" y="270" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Spam tells you who</text>
+<text x="654" y="300" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">Turn off the alias</text>
+<text x="654" y="323" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#D6E6F7">that leaked</text>
+<text x="400" y="418" text-anchor="middle" font-family="sans-serif" font-size="19" font-style="italic" fill="#BFE0FF">An alias per service shows who leaked your address.</text>
+</svg>
