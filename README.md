@@ -41,6 +41,10 @@ The checker only reads and prints. It makes no network calls, collects no passwo
 
 Every concept has an original visual in [assets](assets/README.md), with alt text and a caption. The guide still works with images turned off, because each visual also has a short text version beside it.
 
+## Picture first website
+
+The [website](website/index.html) is a picture first version of this guide, with more graphics and less text on the home surface. Short cards and original visuals lead, and the full chapter depth stays one tap away. The website source lives in this repository, so the repository stays the source of truth. Open `website/index.html` in a browser to read it locally. It asks for nothing: no account, no sign up, no tracking, and no forms collecting personal details.
+
 ## The checklist skill
 
 The [skill](skill/basic-digital-protection/SKILL.md) walks a user through the checklist one step at a time with a coding agent. It confirms before any change, and it never asks for passwords or codes.

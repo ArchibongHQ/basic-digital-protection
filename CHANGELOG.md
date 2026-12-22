@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.0, 22 December 2026
+
+- Picture first website added under `website/`, with more graphics and less text on the home surface.
+- Twenty original website visuals, an interactive worry picker, a 60 minute reset stepper, and chapter cards with depth one tap away.
+- Website asks for nothing: no account, no tracking, and no forms collecting personal details.
+
 ## v0.1.0, 21 December 2026
 
 - First public release.
