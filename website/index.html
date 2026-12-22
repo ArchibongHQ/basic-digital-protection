@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basic Digital Protection: protect your accounts, devices, money and identity</title>
+<meta name="description" content="A plain language guide and checklist to help any person protect accounts, devices, money and identity from common digital attacks, with a visual for every concept.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Basic Digital Protection, back to the top">
+    <span class="brand-mark" aria-hidden="true">&#128737;</span>
+    <span>Basic Digital Protection</span>
+  </a>
+  <nav aria-label="Page sections">
+    <a href="#reset">Reset</a>
+    <a href="#worries">Worries</a>
+    <a href="#chapters">Chapters</a>
+    <a href="#checklists">Checklists</a>
+  </nav>
+  <button id="pause-motion" type="button" aria-pressed="false">Pause motion</button>
+</header>
+
+<main id="main">
+<!-- Hero -->
+<section class="hero anim-zone" id="top" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Pictures first. Plain words. One hour to start.</p>
+    <h1 id="hero-title">Lock your digital front door.</h1>
+    <p class="pitch">Basic Digital Protection is a plain language guide and checklist to help any person protect accounts, devices, money and identity from common digital attacks, with a visual for every concept.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#reset">Start the 60 minute reset</a>
+      <a class="button" href="#worries">What worries you?</a>
+    </div>
+    <p class="hero-note">No account. No sign up. Nothing to install. Just follow the pictures.</p>
+  </div>
+  <figure class="hero-art">
+    <span class="pulse-ring" aria-hidden="true"></span>
+    <img src="assets/hero-shield-house.svg" alt="A house protected by a large shield, with a phone, a bank card and a key safe inside the shield" width="720" height="540" fetchpriority="high">
+    <span class="badge badge-a" aria-hidden="true">Strong passwords</span>
+    <span class="badge badge-b" aria-hidden="true">Second check on</span>
+    <span class="badge badge-c" aria-hidden="true">Backups made</span>
+  </figure>
+</section>
+
+<!-- Big numbers -->
+<section class="numbers" aria-label="The guide in numbers">
+  <div><strong>60</strong><span>minutes for the first reset</span></div>
+  <div><strong>11</strong><span>short chapters to read</span></div>
+  <div><strong>18+</strong><span>visuals that explain each idea</span></div>
+  <div><strong>3</strong><span>rhythms: daily, monthly, yearly</span></div>
+</section>
+
+<!-- 60 minute reset -->
+<section class="section anim-zone" id="reset" aria-labelledby="reset-title">
+  <div class="section-head">
+    <p class="eyebrow">Do this first</p>
+    <h2 id="reset-title">The 60 minute reset</h2>
+    <p>Six steps. Ten minutes each. Tap a step, do it, then move on. You can stop and come back at any time.</p>
+  </div>
+  <img class="wide-art" src="assets/reset-timeline.svg" alt="A one hour timeline split into six ten minute blocks, from securing email to making a backup" width="960" height="300" loading="lazy">
+  <div class="stepper">
+    <div class="step-buttons" role="group" aria-label="Reset steps">
+      <button type="button" class="step-btn is-active" data-step="0" aria-pressed="true"><span>1</span>Email first</button>
+      <button type="button" class="step-btn" data-step="1" aria-pressed="false"><span>2</span>Passwords</button>
+      <button type="button" class="step-btn" data-step="2" aria-pressed="false"><span>3</span>Second check</button>
+      <button type="button" class="step-btn" data-step="3" aria-pressed="false"><span>4</span>Phone and updates</button>
+      <button type="button" class="step-btn" data-step="4" aria-pressed="false"><span>5</span>Money alerts</button>
+      <button type="button" class="step-btn" data-step="5" aria-pressed="false"><span>6</span>Backup and family word</button>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+    <p class="progress-text" id="progress-text" role="status">Step 1 of 6. About 60 minutes left.</p>
+
+    <article class="step-panel" data-panel="0">
+      <h3>Minutes 0 to 10: secure your email first</h3>
+      <p>Your email can reset almost every other account. Protect it before anything else.</p>
+      <ul><li>Give your email a long password you use nowhere else.</li><li>Turn on the second check described in step 3.</li><li>Check the recovery phone number and backup email are yours.</li></ul>
+    </article>
+    <article class="step-panel" data-panel="1">
+      <h3>Minutes 10 to 20: use a password manager</h3>
+      <p>A password manager is an app that remembers a different long password for every account, so you only remember one.</p>
+      <ul><li>Install a well known password manager.</li><li>Change your bank, email and shopping passwords first.</li><li>Let the manager invent each new password for you.</li></ul>
+    </article>
+    <article class="step-panel" data-panel="2">
+      <h3>Minutes 20 to 30: turn on a second check</h3>
+      <p>A second check, often called two factor authentication, asks for a code from your phone as well as your password. A stolen password alone is then not enough.</p>
+      <ul><li>Turn it on for email, banking and social accounts.</li><li>Prefer an authenticator app over text message codes.</li><li>Save the recovery codes on paper, somewhere safe at home.</li></ul>
+    </article>
+    <article class="step-panel" data-panel="3">
+      <h3>Minutes 30 to 40: lock the phone and update everything</h3>
+      <p>Updates fix known holes that attackers already know how to use.</p>
+      <ul><li>Set a strong phone lock and turn on automatic updates.</li><li>Update your computer, browser and main apps.</li><li>Delete apps you no longer use.</li></ul>
+    </article>
+    <article class="step-panel" data-panel="4">
+      <h3>Minutes 40 to 50: turn on money alerts</h3>
+      <p>Fast alerts turn a quiet theft into a problem you can stop the same day.</p>
+      <ul><li>Turn on alerts for every card payment and transfer.</li><li>Set a daily transfer limit you can live with.</li><li>Save your bank fraud phone number in your contacts.</li></ul>
+    </article>
+    <article class="step-panel" data-panel="5">
+      <h3>Minutes 50 to 60: back up and agree a family word</h3>
+      <p>A backup is a second copy of your photos and files, kept apart from the original.</p>
+      <ul><li>Turn on automatic backup for your phone.</li><li>Copy your most important files to a second place.</li><li>Agree a family code word for urgent money requests.</li></ul>
+    </article>
+    <div class="step-nav">
+      <button type="button" id="step-prev">Back</button>
+      <button type="button" id="step-next" class="primary-btn">Done, next step</button>
+    </div>
+  </div>
+</section>
+
+<!-- Threat picker -->
+<section class="section" id="worries" aria-labelledby="worries-title">
+  <div class="section-head">
+    <p class="eyebrow">Start where it hurts</p>
+    <h2 id="worries-title">What worries you?</h2>
+    <p>Pick the worry closest to yours. You will get the first actions to take and the chapter that explains them.</p>
+  </div>
+  <div class="picker-grid" role="group" aria-label="Choose a worry">
+    <button type="button" class="worry-card" data-worry="email" aria-pressed="false"><img src="assets/picker-hacked-email.svg" alt="An envelope with a warning sign and a broken padlock" width="320" height="220" loading="lazy"><strong>Someone got into my email</strong><span>Strange sent mail, password reset messages you did not ask for.</span></button>
+    <button type="button" class="worry-card" data-worry="bank" aria-pressed="false"><img src="assets/picker-bank-fraud.svg" alt="A bank card with money leaving it towards a hooded figure" width="320" height="220" loading="lazy"><strong>Money left my bank account</strong><span>Payments you do not recognise, or a call that felt wrong.</span></button>
+    <button type="button" class="worry-card" data-worry="phone" aria-pressed="false"><img src="assets/picker-lost-phone.svg" alt="A phone lying on a street with a location pin above it" width="320" height="220" loading="lazy"><strong>I lost my phone</strong><span>Your photos, bank app and codes were all on that phone.</span></button>
+    <button type="button" class="worry-card" data-worry="voice" aria-pressed="false"><img src="assets/picker-fake-voice.svg" alt="A phone call showing a familiar face with a question mark over the voice waves" width="320" height="220" loading="lazy"><strong>A familiar voice asked for money</strong><span>It sounded like family. It may have been a copy made by a computer.</span></button>
+    <button type="button" class="worry-card" data-worry="family" aria-pressed="false"><img src="assets/picker-family.svg" alt="A family under one shield, with a child holding a tablet" width="320" height="220" loading="lazy"><strong>Keeping my family safe</strong><span>Children, parents and shared devices, without spying on anyone.</span></button>
+    <button type="button" class="worry-card" data-worry="work" aria-pressed="false"><img src="assets/picker-work.svg" alt="A laptop and briefcase with a shield, beside a home desk" width="320" height="220" loading="lazy"><strong>Work and home are mixed</strong><span>One laptop for the job, the bank and everything else.</span></button>
+  </div>
+
+  <div class="worry-panels">
+    <article class="worry-panel" data-worry-panel="email">
+      <h3>Someone got into your email: first actions</h3>
+      <ol><li>Change the email password now, from a device you trust.</li><li>Sign out every other session in the account settings.</li><li>Check forwarding rules and delete any you did not create.</li></ol>
+      <p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/03-accounts-and-identity.md">Read chapter 3, accounts and identity</a></p>
+    </article>
+    <article class="worry-panel" data-worry-panel="bank">
+      <h3>Money left your account: first actions</h3>
+      <ol><li>Call your bank now and ask them to freeze the card.</li><li>Ask which payments can still be stopped or reversed.</li><li>Change your banking password from a clean device.</li></ol>
+      <p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/05-money.md">Read chapter 5, money</a></p>
+    </article>
+    <article class="worry-panel" data-worry-panel="phone">
+      <h3>You lost your phone: first actions</h3>
+      <ol><li>Use the find my device service to lock the phone remotely.</li><li>Call your bank and your mobile provider to block the line.</li><li>Change your email and banking passwords from another device.</li></ol>
+      <p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/04-devices.md">Read chapter 4, devices</a></p>
+    </article>
+    <article class="worry-panel" data-worry-panel="voice">
+      <h3>A familiar voice asked for money: first actions</h3>
+      <ol><li>Hang up. Do not send anything while you feel rushed.</li><li>Call the person back on the number you already have saved.</li><li>Ask for the family code word before you act.</li></ol>
+      <p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/07-ai-age-risks.md">Read chapter 7, risks in the age of artificial intelligence</a></p>
+    </article>
+    <article class="worry-panel" data-worry-panel="family">
+      <h3>Keeping your family safe: first actions</h3>
+      <ol><li>Agree one family code word for urgent requests.</li><li>Turn on automatic updates on every family device.</li><li>Give each person their own account on shared computers.</li></ol>
+      <p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/08-home-and-family.md">Read chapter 8, home and family</a></p>
+    </article>
+    <article class="worry-panel" data-worry-panel="work">
+      <h3>Work and home are mixed: first actions</h3>
+      <ol><li>Keep work files in the work account, personal files outside it.</li><li>Use separate browser profiles for work and personal use.</li><li>Ask your employer what to do first if something looks wrong.</li></ol>
+      <p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/09-work.md">Read chapter 9, work</a></p>
+    </article>
+  </div>
+</section>
+
+<!-- Chapters -->
+<section class="section" id="chapters" aria-labelledby="chapters-title">
+  <div class="section-head">
+    <p class="eyebrow">The whole guide, on cards</p>
+    <h2 id="chapters-title">Eleven chapters, three actions each</h2>
+    <p>Read a card in under a minute. Open the deeper note only when you want more, then follow the link to the full chapter.</p>
+  </div>
+  <div class="chapter-grid">
+
+    <article class="chapter-card"><img src="assets/hero-shield-house.svg" alt="A house inside a protective shield" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 1</p><h3>Start here</h3><p class="promise">You will know what to do first, and what can safely wait.</p><ul><li>Do the 60 minute reset.</li><li>Write down your most important accounts.</li><li>Pick one worry and fix that next.</li></ul><details><summary>Go deeper</summary><p>Most harm comes from a small set of common attacks. This chapter orders the work so the biggest risks fall first.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/01-start-here.md">Read the full chapter</a></p></details></article>
+
+    <article class="chapter-card"><img src="assets/picker-hacked-email.svg" alt="An envelope with a warning sign" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 2</p><h3>Know your risks</h3><p class="promise">You will see who might attack you, and what they actually want.</p><ul><li>Name what you most need to protect.</li><li>Think about who would want it.</li><li>Spend effort where the risk is real.</li></ul><details><summary>Go deeper</summary><p>A threat model is simply a short list of what you protect, who might take it, and how. It stops you buying tools you do not need.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/02-threat-model.md">Read the full chapter</a></p></details></article>
+
+    <article class="chapter-card"><img src="assets/chapter-accounts.svg" alt="A row of account doors, each with a different key" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 3</p><h3>Accounts and identity</h3><p class="promise">One stolen password will no longer open everything you own.</p><ul><li>Use a password manager.</li><li>Turn on a second check everywhere.</li><li>Keep recovery codes on paper at home.</li></ul><details><summary>Go deeper</summary><p>Attackers try passwords stolen from one site on many other sites. Different passwords break that chain completely.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/03-accounts-and-identity.md">Read the full chapter</a></p></details></article>
+
+    <article class="chapter-card"><img src="assets/chapter-devices.svg" alt="A phone, laptop and tablet, each with a padlock" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 4</p><h3>Devices</h3><p class="promise">A lost or stolen device stays a bad day, not a disaster.</p><ul><li>Lock every device with a strong code.</li><li>Turn on automatic updates.</li><li>Turn on find my device and backups.</li></ul><details><summary>Go deeper</summary><p>Encryption scrambles the data on a device so it cannot be read without your code. Most modern phones do this by default once locked.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/04-devices.md">Read the full chapter</a></p></details></article>
+
+    <article class="chapter-card"><img src="assets/chapter-money.svg" alt="A bank card and coins behind a shield with an alert bell" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 5</p><h3>Money</h3><p class="promise">Fraud gets spotted in minutes, while it can still be stopped.</p><ul><li>Turn on alerts for every payment.</li><li>Set sensible daily limits.</li><li>Never move money because a caller rushed you.</li></ul><details><summary>Go deeper</summary><p>Banks can often reverse recent payments. Speed matters more than blame, so call first and ask questions later.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/05-money.md">Read the full chapter</a></p></details></article>
+
+    <article class="chapter-card"><img src="assets/chapter-messages.svg" alt="Chat bubbles, one genuine and one with a warning sign" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 6</p><h3>Messages and social accounts</h3><p class="promise">Fake messages will look obvious before you tap anything.</p><ul><li>Check the sender, not just the logo.</li><li>Open apps directly instead of tapping links.</li><li>Share less personal detail in public.</li></ul><details><summary>Go deeper</summary><p>Phishing means a fake message that pretends to be from a trusted sender to steal a password or a payment.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/06-messages-and-social.md">Read the full chapter</a></p></details></article>
+
+    <article class="chapter-card"><img src="assets/ai-fake-video.svg" alt="A video call face splitting into pixels, showing it is not real" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 7</p><h3>Risks in the age of artificial intelligence</h3><p class="promise">A copied voice or face will not be enough to fool you.</p><ul><li>Agree a family code word.</li><li>Call back on a number you already trust.</li><li>Slow down whenever money is urgent.</li></ul><details><summary>Go deeper</summary><p>Computers can now copy a voice from a few seconds of audio. Checking through a second channel defeats the copy.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/07-ai-age-risks.md">Read the full chapter</a></p></details></article>
+
+    <article class="chapter-card"><img src="assets/chapter-home.svg" alt="A home router, doorbell camera and family devices under one roof" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 8</p><h3>Home and family</h3><p class="promise">Everyone at home gets safer, without anyone being spied on.</p><ul><li>Change the router password from the default.</li><li>Give each person their own account.</li><li>Talk through scams before they happen.</li></ul><details><summary>Go deeper</summary><p>Home cameras, doorbells and speakers are small computers. They need updates and strong passwords like any other device.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/08-home-and-family.md">Read the full chapter</a></p></details></article>
+
+    <article class="chapter-card"><img src="assets/picker-work.svg" alt="A work laptop kept apart from personal items" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 9</p><h3>Work</h3><p class="promise">A problem at work stays at work, and the reverse is also true.</p><ul><li>Keep work and personal accounts apart.</li><li>Lock your screen when you step away.</li><li>Report strange messages quickly, without shame.</li></ul><details><summary>Go deeper</summary><p>Attackers often enter a company through one person. Reporting fast protects your colleagues as well as you.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/09-work.md">Read the full chapter</a></p></details></article>
+
+    <article class="chapter-card"><img src="assets/first-hour.svg" alt="A clock face with the first hour marked in red, amber and green" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 10</p><h3>The first hour playbook</h3><p class="promise">When something goes wrong, you will know the order to act in.</p><ul><li>Stop the bleeding: freeze, lock, sign out.</li><li>Call the bank or provider early.</li><li>Write down times, amounts and names.</li></ul><details><summary>Go deeper</summary><p>Calm order beats panic. The playbook below puts the same steps into red, amber and green.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/10-first-hour-playbook.md">Read the full chapter</a></p></details></article>
+
+    <article class="chapter-card"><img src="assets/checklist-rhythm.svg" alt="A calendar with daily, monthly and yearly check marks" width="320" height="200" loading="lazy"><p class="chapter-num">Chapter 11</p><h3>Checklists</h3><p class="promise">Small habits keep the protection working after day one.</p><ul><li>Glance at alerts every day.</li><li>Review accounts every month.</li><li>Refresh passwords and backups every year.</li></ul><details><summary>Go deeper</summary><p>Protection fades when nobody maintains it. Short checklists turn maintenance into a rhythm you can keep.</p><p><a href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/11-checklists.md">Read the full chapter</a></p></details></article>
+  </div>
+</section>
+
+<!-- Artificial intelligence risks -->
+<section class="section" id="ai-risks" aria-labelledby="ai-title">
+  <div class="section-head">
+    <p class="eyebrow">New tricks, old defences</p>
+    <h2 id="ai-title">Risks in the age of artificial intelligence</h2>
+    <p>Artificial intelligence means computer software that can copy voices, faces and writing. The defence is still simple: check through a second channel.</p>
+  </div>
+  <div class="ai-grid">
+    <article class="ai-card"><img src="assets/ai-voice-clone.svg" alt="A voice waveform being copied from one phone to another" width="320" height="220" loading="lazy"><h3>Copied voices</h3><p>A few seconds of audio can copy a voice. Hang up and call back on the saved number.</p></article>
+    <article class="ai-card"><img src="assets/ai-fake-video.svg" alt="A face on a video call breaking into pixels" width="320" height="220" loading="lazy"><h3>Fake video</h3><p>A face on a call can be generated. Ask the person to turn sideways or hold up a hand.</p></article>
+    <article class="ai-card"><img src="assets/ai-phishing.svg" alt="A polished fake email with a hook hidden inside it" width="320" height="220" loading="lazy"><h3>Perfect fake messages</h3><p>Fake emails no longer have spelling mistakes. Check the sender address, not the writing.</p></article>
+    <article class="ai-card"><img src="assets/ai-agent-permissions.svg" alt="A robot assistant asking permission before opening a door" width="320" height="220" loading="lazy"><h3>Helpful software agents</h3><p>Software that acts for you needs limits. Give it the smallest access that does the job.</p></article>
+    <article class="ai-card"><img src="assets/family-code-word.svg" alt="Two family members exchanging a secret code word in a speech bubble" width="320" height="220" loading="lazy"><h3>The family code word</h3><p>Agree one word only family knows. No code word, no urgent money. Ever.</p></article>
+  </div>
+</section>
+
+<!-- Checklist rhythm -->
+<section class="section" id="checklists" aria-labelledby="checklist-title">
+  <div class="section-head">
+    <p class="eyebrow">Keep it working</p>
+    <h2 id="checklist-title">Three rhythms: daily, monthly, yearly</h2>
+  </div>
+  <img class="wide-art" src="assets/checklist-rhythm.svg" alt="Three calendar rings showing daily, monthly and yearly security checks" width="960" height="300" loading="lazy">
+  <div class="rhythm-grid">
+    <article class="rhythm-card"><h3>Daily, two minutes</h3><ul><li>Glance at bank and card alerts.</li><li>Delete messages that rush you.</li><li>Lock devices when you walk away.</li></ul></article>
+    <article class="rhythm-card"><h3>Monthly, twenty minutes</h3><ul><li>Review bank statements line by line.</li><li>Install waiting updates everywhere.</li><li>Check which apps can see your accounts.</li></ul></article>
+    <article class="rhythm-card"><h3>Yearly, one hour</h3><ul><li>Refresh your most important passwords.</li><li>Test that a backup really restores.</li><li>Review recovery codes and contacts.</li></ul></article>
+  </div>
+  <p class="center"><a class="button" href="https://github.com/ArchibongHQ/basic-digital-protection/blob/main/guide/printable-checklist.md">Open the printable checklist</a></p>
+</section>
+
+<!-- First hour -->
+<section class="section" id="first-hour" aria-labelledby="first-hour-title">
+  <div class="section-head">
+    <p class="eyebrow">When something goes wrong</p>
+    <h2 id="first-hour-title">The first hour playbook</h2>
+    <p>Red first, then amber, then green. The order matters more than speed alone.</p>
+  </div>
+  <img class="wide-art" src="assets/first-hour.svg" alt="A clock divided into red, amber and green zones for the first hour after an attack" width="960" height="300" loading="lazy">
+  <div class="rag-grid">
+    <article class="rag red"><h3>Red: stop the harm</h3><ul><li>Freeze the card or lock the device.</li><li>Sign out every session you do not recognise.</li><li>Call the bank or provider now.</li></ul></article>
+    <article class="rag amber"><h3>Amber: close the doors</h3><ul><li>Change passwords from a clean device.</li><li>Turn on a second check where it was off.</li><li>Warn family and contacts about fake messages.</li></ul></article>
+    <article class="rag green"><h3>Green: record and recover</h3><ul><li>Write down times, amounts and who you spoke to.</li><li>Keep screenshots and reference numbers.</li><li>Restore from backup once accounts are safe.</li></ul></article>
+  </div>
+</section>
+
+<!-- Honest limits -->
+<section class="section limits" aria-labelledby="limits-title">
+  <div class="section-head">
+    <p class="eyebrow">Honest limits</p>
+    <h2 id="limits-title">What this guide cannot do</h2>
+  </div>
+  <ul class="limits-list">
+    <li>It cannot make you impossible to attack. It makes common attacks much harder and faster to spot.</li>
+    <li>It cannot replace your bank, your employer or the police when a crime has happened. Call them early.</li>
+    <li>It cannot cover every country, bank or device. Menu names will differ, so look for the same idea in different words.</li>
+    <li>It cannot stay current forever. Threats change, so repeat the yearly check and reread the chapters.</li>
+  </ul>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="section-head">
+    <p class="eyebrow">Common questions</p>
+    <h2 id="faq-title">Questions people ask first</h2>
+  </div>
+  <div class="faq-list">
+    <details><summary>Do I need to buy anything?</summary><p>No. The reset uses settings and free tools already on most phones and computers. A paid password manager is optional.</p></details>
+    <details><summary>I am not good with technology. Can I still do this?</summary><p>Yes. Each step is written in plain words with a picture. Do one step at a time, and ask a trusted person to sit with you if that helps.</p></details>
+    <details><summary>What if I already clicked a fake link?</summary><p>Do not panic. Change that account password from a clean device, turn on a second check, and watch for alerts. Then follow the first hour playbook above.</p></details>
+    <details><summary>How long does the whole guide take?</summary><p>The reset takes about sixty minutes. The eleven chapters take an evening to read, and the checklists keep it working afterwards.</p></details>
+    <details><summary>Can I share this with my family?</summary><p>Yes, please do. Send them this page, agree a family code word together, and do the reset side by side.</p></details>
+  </div>
+</section>
+
+<!-- Download and sources -->
+<section class="section download" aria-labelledby="download-title">
+  <h2 id="download-title">Take the guide with you</h2>
+  <p>Download the full guide pack, print the checklists, and keep a copy at home for the day you need it most.</p>
+  <p><a class="button primary" href="https://github.com/ArchibongHQ/basic-digital-protection/releases/tag/v0.1.0">Download the guide, version 0.1.0</a></p>
+  <p class="sources">Sources note: this guide is an original rewrite and expansion of a public digital hygiene guide by Andrej Karpathy, updated for current threats and checked against public guidance from banks, device makers and national cyber security agencies. Wording, structure and visuals here are new.</p>
+</section>
+</main>
+
+<footer>
+  <p>Basic Digital Protection. Maintained by Peter Archibong (ArchibongHQ).</p>
+  <p><a href="https://github.com/ArchibongHQ/basic-digital-protection">Read the guide source</a> <span aria-hidden="true">|</span> <a href="#top">Back to the top</a></p>
+</footer>
+</body>
+</html>
