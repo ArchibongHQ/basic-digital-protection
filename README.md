@@ -43,7 +43,7 @@ Every concept has an original visual in [assets](assets/README.md), with alt tex
 
 ## Picture first website
 
-The [website](website/index.html) is a picture first version of this guide, with more graphics and less text on the home surface. Short cards and original visuals lead, and the full chapter depth stays one tap away. The website source lives in this repository, so the repository stays the source of truth. Open `website/index.html` in a browser to read it locally. It asks for nothing: no account, no sign up, no tracking, and no forms collecting personal details.
+The [website](website/index.html) is a picture first version of this guide, with more graphics and less text on the home surface. Short cards and original visuals lead, and the full chapter depth stays one tap away. Read it live at [basic-digital-protection.pages.dev](https://basic-digital-protection.pages.dev/). The website source lives in this repository, so the repository stays the source of truth. Corrections land in this repository first, and the live site is then redeployed from the merged source. Open `website/index.html` in a browser to read it locally. It asks for nothing: no account, no sign up, no tracking, and no forms collecting personal details.
 
 ## The checklist skill
 

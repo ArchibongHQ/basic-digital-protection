@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Picture first website released publicly at https://basic-digital-protection.pages.dev/ from the exact merged website source in this repository. Corrections land in this repository first, and the live site is then redeployed.
+
 ## v0.2.0, 22 December 2026
 
 - Picture first website added under `website/`, with more graphics and less text on the home surface.
